@@ -172,17 +172,36 @@ main > section {
    Write your choice in each comment, then build it.
    ========================================================== */
 
-/* L1: Track cards              My choice: ________ */
+/* L1: Track cards              My choice: grid */
+.track-grid{
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(4, 1fr);
+}
 
+/* L2: Schedule rows            My choice: flex */
+.schedule-list li{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
 
-/* L2: Schedule rows            My choice: ________ */
+/* L3: Past winners gallery     My choice: grid */
+.winners-grid{
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(3, 2fr);
+}
 
-
-/* L3: Past winners gallery     My choice: ________ */
-
-
-/* L4: Sponsor row              My choice: ________ */
-
+/* L4: Sponsor row              My choice: flex */
+.sponsor-row{
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
 
 /* ==========================================================
    PART 2: RESPONSIVE DESIGN
