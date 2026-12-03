@@ -243,19 +243,66 @@ img{
    ========================================================== */
 
 /* N1: Header bar */
-
+.header-bar{
+  display: flex;
+  padding: 12px 16px;
+  align-items: center;
+  justify-content: space-between;
+}
 
 /* N2: Menu links */
+.main-nav ul{
+  margin: 0;
+  padding: 0;
+}
 
-
+.main-nav a{
+  display: block;
+  padding: 12px 16px;
+  border: 1px solid #4A5F8C;
+}
 /* N3: Current page */
-
+.main-nav .current{
+  background-color: #CADCFC;
+  color: #1F3864;
+}
 
 /* N4: Hide the menu until it's opened (JavaScript goes in js/nav.js) */
+.main-nav{
+  display: none;
+}
 
+.main-nav.open{
+  display: block ;
+}
 
 /* N5: Desktop navigation */
 
+@media (min-width: 900px) {
+  .site-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 16px;
+  }
+  .nav-toggle{
+    display: none;
+  }
+  .main-nav{
+    display: flex;
+  }
+  .main-nav ul{
+    list-style-type: none;
+    display: flex;
+    gap: 8px;
+    flex-wrap: nowrap;
+    border-top: none;
+    padding: 8x 14px;
+    border-radius: 6px;
+  }
+    
+
+}
 
 /* ==========================================================
    STRETCH (only after everything above is done and pushed)
