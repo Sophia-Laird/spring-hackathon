@@ -191,7 +191,7 @@ main > section {
 .winners-grid{
   display: grid;
   gap: 16px;
-  grid-template-columns: repeat(3, 2fr);
+  grid-template-columns: repeat(2, 3fr);
 }
 
 /* L4: Sponsor row              My choice: flex */
@@ -207,14 +207,36 @@ main > section {
    PART 2: RESPONSIVE DESIGN
    ========================================================== */
 
-/* M1: Flexible images */
+/* Every screen: one column */
+.track-grid {
+  grid-template-columns: 1fr;
+}
 
+/* M1: Flexible images */
+img{
+  max-width: 100%;
+  height: auto;
+}
 
 /* M2: Track cards, mobile-first */
+@media (min-width: 600px) {
+  .track-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
 
+@media (min-width: 900px) {
+  .track-grid{
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
 
 /* M3: Gallery, mobile-first */
-
+@media (min-width: 900px) {
+  .winners-grid{
+    grid-template-columns: repeat(3, auto);
+  }
+}
 
 /* ==========================================================
    PART 3: NAVIGATION
